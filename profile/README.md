@@ -19,7 +19,7 @@ Within these services we coordinate pre-construction and budgeting, permits and 
  
 ## Who we work with
  
-Developers, municipal officials, owners of high-value residential lots, commercial landlords, and owner-users and investors who want execution certainty.
+Developers, municipal officials, owners of high-value residential lots, commercial landlords, and owner-users and investors.
  
 ## Service area
  
